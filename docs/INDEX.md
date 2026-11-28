@@ -83,3 +83,17 @@ Contratos de API, esquemas, modelos ER y decisiones técnicas.
 - **[Reflexión de Cierre: De Velocidad a Evidencia](project/engineering-reality-check.md):** Cambio de fase para pasar de implementación acelerada a evaluación técnica.
 - **[Presentación para Video de 1 Minuto](project/presentacion-video-1min.md):** Slides Marp sobre el proyecto, arquitectura y demo. Guion narrado con tiempos en [Guion del Video](project/guion-video-1min.md).
 - **[MANUALES POR SERVICIO (Índice Técnico)](project/services/TECHNICAL_INDEX.md):** **Punto de partida para codear.** Documentación fragmentada por servicio y base compartida.
+
+---
+
+## ☁️ Arquitectura v2 Cloud-Native en AWS (Fase 0)
+
+> Documentación de ingeniería para la evolución SaaS multi-tenant en AWS y laboratorio SAA-C03.
+
+- **[Resumen y Hoja de Ruta v2](v2-cloud-native/README.md)**
+- **[01 — Requisitos, Historias de Usuario y SLAs](v2-cloud-native/01-requisitos-historias-slas.md)**
+- **[02 — Modelo de Datos Híbrido (ER + DynamoDB + Redis) y Diccionario de Datos](v2-cloud-native/02-modelo-datos-y-diccionario.md)**
+- **[03 — Contrato de API REST (Endpoints, HTTP Codes, Headers)](v2-cloud-native/03-api-contract.md)**
+- **[04 — Seguridad, IAM y Topología de Red VPC](v2-cloud-native/04-seguridad-iam-y-vpc.md)**
+- **[05 — Registros de Decisiones Arquitectónicas (ADRs v2)](v2-cloud-native/05-adrs-v2.md)**
+- **[06 — Diagramas de Arquitectura y UML](v2-cloud-native/06-diagramas-arquitectura-y-uml.md)**
